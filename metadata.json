@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS",
+  "description": "نظام شخصي متكامل باللغة العربية لإدارة الحياة والإنتاجية والمهام والمشاريع والعادات والأهداف والأفكار وإحصائيات العمل وصناعة المحتوى في مكان واحد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
